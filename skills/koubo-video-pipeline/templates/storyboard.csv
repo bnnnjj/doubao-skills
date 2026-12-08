@@ -1,0 +1,6 @@
+shot,t0,t1,caption,image,effect,note
+01,0.0,5.10,第一句字幕,assets/01-开场.png,fade_in,主体居中偏左
+02,5.10,11.00,第二句字幕,assets/02-主体.png,count_up,数字放右侧
+03,11.00,16.50,第三句字幕,assets/03-对比.png,strike,错误项划线
+04,16.50,22.00,第四句字幕,assets/04-列举.png,card,信息卡从左入
+05,22.00,28.00,第五句字幕,assets/05-收束.png,none,静态留 2 秒

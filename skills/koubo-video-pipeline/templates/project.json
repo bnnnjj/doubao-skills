@@ -1,0 +1,40 @@
+{
+  "_comment": "口播视频工程配置骨架。填空即用：只改这里，不要改渲染脚本。",
+  "title": "片名",
+  "style": "flat",
+  "canvas": { "w": 1080, "h": 1920, "fps": 30 },
+  "voiceover": "voiceover.wav",
+  "output": "output.mp4",
+  "sfx": { "enabled": true, "pop": 0.35, "whoosh": 0.25 },
+  "captions": [
+    { "t0": 0.0, "t1": 2.35, "text": "第一句字幕" },
+    { "t0": 2.35, "t1": 5.1, "text": "第二句字幕" }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "t0": 0.0,
+      "t1": 5.1,
+      "title": "开场",
+      "image": "assets/01-开场.png",
+      "effects": [
+        { "kind": "fade_in", "at": 0.0, "hold": null },
+        { "kind": "card", "at": 2.4, "hold": 2.0 }
+      ]
+    },
+    {
+      "id": 2,
+      "t0": 5.1,
+      "t1": 11.0,
+      "title": "主体",
+      "image": "assets/02-主体.png",
+      "effects": [{ "kind": "count_up", "at": 0.5, "hold": 2.5, "to": 3200 }]
+    }
+  ],
+  "meta": {
+    "created": "2026-12-08",
+    "timeliness_check": "2026-12-08",
+    "voice_source": "ai",
+    "unverified_facts": []
+  }
+}
